@@ -149,6 +149,6 @@ input,button {
   width: 224px;
 }
 
-.tasks-list__item.edit-mode.edit-mode .task-label {
+.tasks-list__item.edit-mode .task-label {
   display: none;
 }
