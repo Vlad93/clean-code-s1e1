@@ -32,21 +32,21 @@ var createNewTaskElement=function(taskString){
   var deleteButton=document.createElement("button");//delete button
   var deleteButtonImg=document.createElement("img");//delete button image
 
-  listItem.className="tasks-list__item";
+  listItem.classList.add("tasks-list__item", "task-item");
 
   label.innerText=taskString;
-  label.className="task-label";
+  label.className="task-item__label";
 
   //Each elements, needs appending
   checkBox.type="checkbox";
-  checkBox.className="task-checkbox";
+  checkBox.className="task-item__checkbox";
   editInput.type="text";
-  editInput.className="task-input";
+  editInput.className="task-item__input";
 
   editButton.innerText="Edit"; //innerText encodes special characters, HTML does not.
-  editButton.classList.add("edit", "btn");
+  editButton.classList.add("task-item__edit", "edit", "btn");
 
-  deleteButton.classList.add("delete", "btn");
+  deleteButton.classList.add("task-item__delete", "delete", "btn");
   deleteButtonImg.src="./remove.svg";
   deleteButtonImg.alt="delete icon";
   deleteButtonImg.className="delete__icon";
